@@ -1,0 +1,15 @@
+## AI (Large Language Model)
+
+
+- It is possible to incorporate a large language model chatbot into our website, but
+the easiest and cheapest approach (computing power wise) is to use a third-party API 
+like ChatGPT or Gemini, this however costs real $, which may not work out for the long-term.
+
+The Issues:
+    - We need a way to encrypt our API key (this is how OpenAI would know we are making requests)
+
+    - We could realistically use club funding for chatbots, but this is unrealistic. 
+
+    - A local large language model is expensive and extremely complicated, this costs time,
+        theoretically, it is possible, but requires extensive research in a lighter languasge model,
+        we also need to know what hardware the website would be hosted on. 
