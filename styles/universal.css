@@ -1,0 +1,69 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+
+/*-------------------- Header --------------------*/
+#universal_header {
+    /* positioning */
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    padding-top: 0.8em;
+    padding-bottom: 0.8em;
+    /* styling */
+    font-size:xx-large;
+    background-color: #00325D;
+    color: #FFFFFF 
+    /* TODO: Utopia Font Reccommended */
+    /* TODO: Do we want a gradient? More styles?*/
+}
+
+/*-------------------- Nav Bar --------------------*/
+#universal_nav_bar ul {
+    /* positioning */
+    display: flex;
+    justify-content: space-around;
+    flex-direction: row;
+    list-style-type: none;
+    border: 2px solid #205098;
+    background-color: #00497A;
+}
+
+#universal_nav_bar ul li {
+    flex: 1;
+}
+
+#universal_nav_bar ul li a {
+    text-align: center;
+    color: #FFFFFF;
+    background-color: #00497A;
+    text-decoration: none;
+    display: block;
+    width: 100%;
+    padding-top: 0.2em; 
+    padding-bottom: 0.2em;
+    font-size: x-large; 
+    /* TODO: Add Utopia? */
+    font-family: "Libre Franklin", sans-serif;
+}
+
+#universal_nav_bar ul li a:hover {
+    background-color: #205098;
+    transition: 200ms;
+}
+
+
+/*-------------------- Footer --------------------*/
+
+
+#universal_footer {
+    background-color: #00325D;
+    color: #FFFFFF;
+    display:flex;
+    justify-content: center;
+    padding-top: 1em;
+    padding-bottom: 1em;
+}
