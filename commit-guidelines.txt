@@ -1,0 +1,30 @@
+Commit messages must start off with one of the following:
+
+feat: A new feature 
+fix: A bug fix 
+docs: Documentation only changes 
+style: Changes that do not affect the meaning of the code 
+refactor: A code change that neither fixes nor adds a feature 
+perf: A code change that improves performance 
+test: Adding tests 
+chore: Changes to the build process, aux tools, libraries, moving files, etc.
+
+
+Commit messages should not exceed 100 characters, (keep it high level, shorter messages are better).
+To avoid long messages, perform commits often, don't do all your work at once, and have a single commit for that. 
+
+
+Commit messages should be present tense and not past tense. 
+
+An example of proper git messages are shown below.
+
+**WRONG**
+feat: implemented css header, body and footer, as well as the html to reflect the css changes. also added some javascript to give it special functions. changed variable names in the old javascript
+
+*CORRECT* (multiple commits)
+(each line represents a commit) 
+
+feat: add css header, body, and footer to about page 
+feat: add html that works along with given css 
+feat: implement special functions to the about page with in js file 
+refactor: change variable names in js file
